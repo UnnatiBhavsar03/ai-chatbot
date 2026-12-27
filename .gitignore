@@ -1,0 +1,18 @@
+# Environment & secrets
+backend/.env
+
+# Python virtual environment & cache
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Frontend dependencies & build output
+frontend/node_modules/
+frontend/dist/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs
+*.log
